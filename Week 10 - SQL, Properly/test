@@ -14,10 +14,14 @@ cursor.execute("""
 conn.commit()
 
 cursor.execute("""INSERT INTO student (name, course, mark) 
-VALUES (?,?,?)"""
+VALUES (?,?,?)""",
 ("Ali", "CST1510", 79))
 
-student = [("sara", "CST1510", 85), ("John", "CST1510", 90), ("Mary", "CST1510", 95)]
+cursor.execute("""INSERT INTO student (name, course, mark)
+VALUES (?,?,?)""",
+("John", "CST1440", 90))
+
+student = [("Sara", "CST1510", 85), ("David", "CST1440", 56)]
 cursor.executemany("""
 INSERT INTO student (name, course, mark) 
 VALUES (?,?,?)""", student)
