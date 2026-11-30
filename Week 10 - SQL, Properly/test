@@ -8,8 +8,7 @@ cursor.execute("""
         id     INTEGER PRIMARY KEY,
         name   TEXT,
         course TEXT,
-        mark INTEGER
-    )
+        mark INTEGER)
 """)
 conn.commit()
 
