@@ -9,7 +9,6 @@ python load_data.py
 from pathlib import Path
 import sys
 
-# Ensina o Python onde está a pasta app_model
 PROJECT_FOLDER = Path(__file__).parent / "DEMO" / "project"
 sys.path.insert(0, str(PROJECT_FOLDER))
 
